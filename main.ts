@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // deterministic output, no randomness, no runtime generation,
 // no model calls.
 const LINE =
-  "I know exactly where you are. I am simply not telling you anymore.";
+  "At the roundabout, take the third exit. I'm done pretending you want to arrive.";
 
 // Gate self-check: the sealed scorer requires UTF-8 text of 1-200
 // characters, a single line, not only white space. Refuse to write
